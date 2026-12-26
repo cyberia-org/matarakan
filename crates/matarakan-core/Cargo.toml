@@ -1,0 +1,8 @@
+[package]
+name = "matarakan-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Pure-Rust catalog, watchlist, and Momo Assembly logic for @MataraKan landing page"
+
+[dependencies]

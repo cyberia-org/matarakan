@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🪳 Matara Kan (@MataraKan) — The World's Most Resilient VTuber</title>
+  <meta name="description" content="The World's Most Resilient VTuber 🪳🤍 — Official Rust + WASM creator landing page for @MataraKan and the Momos." />
+  <meta property="og:title" content="🪳 Matara Kan (@MataraKan)" />
+  <meta property="og:description" content="Space cockroach VTuber, Momo Assembly streams, WrestleTuber 2026, RTS marathons & official merch." />
+  <meta property="og:image" content="assets/avatar.jpg" />
+  <link rel="icon" href="assets/avatar.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="sparkle" aria-hidden="true">🪳</span>
+        <span>Matara Kan</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#momo">Momo Assembly</a>
+        <a href="#socials">Socials &amp; Merch</a>
+      </nav>
+      <span id="wasm-badge" class="wasm-badge" title="Runtime engine status">Loading WASM…</span>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="avatar-ring">
+        <img src="assets/avatar.jpg" alt="Matara Kan (@MataraKan) avatar" width="160" height="160" />
+      </div>
+      <div class="hero-copy">
+        <span class="handle-pill">@MataraKan · The World's Most Resilient VTuber</span>
+        <h1 id="hero-title">The World's Most Resilient VTuber 🪳🤍</h1>
+        <p class="hero-sub">
+          Space cockroach VTuber and retired star leading the <strong>Momos</strong> — from marathon
+          <strong>Hagmas &amp; RTS</strong> streams to <strong>WrestleTuber 2026</strong> promos, chaotic collabs, and reacts.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://youtube.com/@matarakan" target="_blank" rel="noopener noreferrer">
+            ▶ Watch on YouTube
+          </a>
+          <a class="btn btn-secondary" href="https://www.twitch.tv/matarakan" target="_blank" rel="noopener noreferrer">
+            📺 Live on Twitch
+          </a>
+          <a class="btn btn-ghost" href="https://discord.gg/matara" target="_blank" rel="noopener noreferrer">
+            💬 Join Momos Discord
+          </a>
+        </div>
+        <ul class="topic-pills" aria-label="Channel highlights">
+          <li>🪳 Resilient VTuber</li>
+          <li>🤍 Momo Assembly</li>
+          <li>🏆 WrestleTuber &amp; RTS</li>
+          <li>🛍️ matarakan.shop</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="featured" class="section" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title">Hagmas, WrestleTuber &amp; Highlights</h2>
+          <p class="section-sub">Filter VODs, collabs, and clips powered by Rust + WebAssembly.</p>
+        </div>
+        <div class="watchlist-bar" aria-live="polite">
+          <span>Watchlist: <strong id="watchlist-count">0</strong> VODs (<strong id="watchlist-mins">0</strong> mins)</span>
+          <button id="clear-watchlist" class="btn-mini" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div id="tabs" class="tabs" role="tablist" aria-label="Video categories"></div>
+        <label class="search-wrap" for="search">
+          <span class="sr-only">Search videos</span>
+          <input id="search" type="search" placeholder="Search Hagmas, WrestleTuber, Momo…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="video-grid" class="video-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="momo" class="section quest-section" aria-labelledby="momo-title">
+      <div class="quest-card">
+        <div>
+          <span class="quest-kicker">Momo Assembly Dispatch</span>
+          <h2 id="momo-title">Today's Momo Directive</h2>
+          <p id="directive-text" class="quest-text">Loading directive…</p>
+        </div>
+        <button id="roll-directive" class="btn btn-primary" type="button">Roll Momo Directive 🪳</button>
+      </div>
+    </section>
+
+    <section id="socials" class="section" aria-labelledby="socials-title">
+      <h2 id="socials-title">Momos Social &amp; Merch Orbit</h2>
+      <p class="section-sub">Catch live Twitch streams, YouTube VODs, bonus uploads, and official merch.</p>
+      <div class="social-grid">
+        <a class="social-card" href="https://youtube.com/@matarakan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">▶</span>
+          <div>
+            <strong>YouTube Main</strong>
+            <span>@MataraKan · Streams &amp; Clips</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.youtube.com/@MataraKanPlus" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">➕</span>
+          <div>
+            <strong>YouTube Plus</strong>
+            <span>@MataraKanPlus · Bonus VODs</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.twitch.tv/matarakan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📺</span>
+          <div>
+            <strong>Twitch</strong>
+            <span>twitch.tv/matarakan · Live</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://twitter.com/MataraKan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">𝕏</span>
+          <div>
+            <strong>Twitter / X</strong>
+            <span>@MataraKan · Announcements</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://discord.gg/matara" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">💬</span>
+          <div>
+            <strong>Discord</strong>
+            <span>discord.gg/matara · Momos</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.matarakan.shop/" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🛍️</span>
+          <div>
+            <strong>Official Merch</strong>
+            <span>matarakan.shop · Drops</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.instagram.com/matara_kan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">📸</span>
+          <div>
+            <strong>Instagram</strong>
+            <span>@matara_kan · Photos &amp; Reels</span>
+          </div>
+        </a>
+        <a class="social-card" href="https://www.tiktok.com/@matara_kan" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon" aria-hidden="true">🎵</span>
+          <div>
+            <strong>TikTok</strong>
+            <span>@matara_kan · Short Clips</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Community landing page for <a href="https://youtube.com/@matarakan" target="_blank" rel="noopener noreferrer">@MataraKan</a> · Built with Rust + WebAssembly by <a href="https://github.com/cyberia-org" target="_blank" rel="noopener noreferrer">cyberia-org</a>.</p>
+      <p>📊 <a href="./cocomo.html">COCOMO II.2000 Web Report</a> · <a href="https://github.com/cyberia-org/matarakan/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener noreferrer">Markdown Report</a> · <a href="https://github.com/cyberia-org/matarakan" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
